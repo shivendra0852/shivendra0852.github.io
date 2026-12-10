@@ -1,518 +1,256 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shivendra's Portfolio</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-    <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
-    <link rel="stylesheet" href="calendar.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivendra Shrivastwa — Backend Engineer</title>
+<meta name="description" content="Backend engineer at NoBroker. Payouts, settlement and work orders in Java 17, Spring Boot, Kafka and Redis.">
+<meta name="theme-color" content="#08090b">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Shivendra Shrivastwa — Backend Engineer">
+<meta property="og:description" content="I build payout systems that can't pay twice. Backend engineer at NoBroker, Java 17 and Spring Boot.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090b'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23ff5a2c' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/shivendra.jpg">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-
 <body>
-    <div id="container">
-        <div id="navbar">
-            <div class="name-logo">Shivendra!</div>
-            <div class="menu">
-                <a href="#home-section">Home</a>
-                <a href="#about-section">About</a>
-                <a href="#education-section">Education</a>
-                <a href="#skill-section">Skills</a>
-                <a href="#project-section">Projects</a>
-                <a style="cursor: pointer;" download onclick="openResume()">Resume</a>
-                <a href="#contact-section">Contact</a>
-            </div>
-            <!-- <input type="checkbox" id="check" onclick="mycheck()"> -->
-            <label for="check" class="menu-btn">
-                <i class="uil uil-bars"></i>
-            </label>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top"><span class="brand-mark">S</span> Shivendra Shrivastwa</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#sidework">Side work</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-resume" href="assets/Shivendra_Shrivastwa_Resume.pdf" download>Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="label"><span class="dot"></span>Backend engineer · Bengaluru</p>
+        <h1>Shivendra<br>Shrivastwa</h1>
+        <p class="hero-line">I build payout systems that <em>can't pay twice.</em></p>
+        <p class="hero-sub">Backend engineer at NoBroker, three years in Java 17 and Spring Boot. I own the interiors backend: partner payouts and settlement, work order tracking, and the approval workflow used across all three verticals.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">Read the work</a>
+          <a class="btn btn-ghost" href="assets/Shivendra_Shrivastwa_Resume.pdf" download>Resume, PDF</a>
         </div>
-        <section id="home-section" class="home-section">
-            <div id="home">
-                
-                <div class="profile-details">
-                    <div class="text-1">
-                        Hey, I'm <span class="text-1-name">Shivendra!</span>
-                    </div>
-                    <div class="text-2">Java Back End Developer</div>
-                    <div class="text-3">A passionate Java Back End Developer with a problem-solving mindset and excellent team management skills. Capable of adapting to different ethical work cultures effortlessly.</div>
-                    <a style="cursor: pointer;" class="appointment-btn" download onclick="openResume()">Resume &nbsp; <i class="uil uil-file-download"></i></a>
-                </div>
-                <div class="shivendra-image">
-                    <svg id="home_blob" viewBox="0 -20 230 215" xmlns="http://www.w3.org/2000/svg">
-                        <mask id="mask0" mask-type="alpha">
-                            <path
-                                d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z" />
-                        </mask>
-                        <g mask="url(#mask0)">
-                            <path
-                                d="M190.312 36.4879C206.582 62.1187 201.309 102.826 182.328 134.186C163.346 165.547 130.807 187.559 100.226 186.353C69.6454 185.297 41.0228 161.023 21.7403 129.362C2.45775 97.8511 -7.48481 59.1033 6.67581 34.5279C20.9871 10.1032 59.7028 -0.149132 97.9666 0.00163737C136.23 0.303176 174.193 10.857 190.312 36.4879Z" />
-                            <image id="home_blob-image" xlink:href="media\shivendra0852.jpg" />
-                        </g>
-                    </svg>
-                </div>
-            </div>
-        </section>
-        <section id="about-section" class="about-section">
-            <div id="about">
-                <div class="about-part-1">
-                    <div class="about-text-1">About Me</div>
-                    <div class="about-text-2">---Introduction---</div>
-                </div>
-                <div class="about-part-2">
-                    <div class="about-image">
-                        <img src="media\shivendra.png" alt="image">
-                    </div>
-                    <div class="about-intro">
-                        <div class="about-intro-text-1">
-                            A results-driven Java Full Stack Web Developer with one year of experience in creating impactful Java-based
-web applications featuring full front-end integration. Known for my commitment to continuous learning and
-advanced technical proficiency, I excel in problem-solving and maintaining high coding standards. As a
-strong team player with excellent communication skills, I effectively analyze requirements to enhance user
-experiences through innovative solutions.
-                        </div>
-                        <div class="about-intro-text-2">
-                            <div class="box-1"><span class="text-1">1.2+</span><br> Years of work experience</div>
-                            <div class="box-2"><span class="text-2">500+</span><br> DSA problems solved</div>
-                            <div class="box-3"><span class="text-3">30+</span><br> Leetcode problem solved</div>
-                        </div>
-                        <!-- <a href="https://drive.google.com/file/d/1MoTc7gZjvrfdnk3QEu77HPIjI_PiWsKV/view?usp=sharing" target="_blank" class="resume-btn">Resume &nbsp;<i class="uil uil-file-download"></i></a> -->
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skill-section">
-            <div id="skill">
-                <div class="skill-text-1">Tech Stacks & Tools</div>
-                <div class="skill-part-1">
-                    <div class="frontend-text">Front End</div>
-                    <div class="frontend-icons">
-                        <div>
-                            <img src="media\icons8-html-5-250.png" alt="html">
-                            <div>HTML</div>
-                        </div>
-                        <div>
-                            <img src="media\icons8-css3-300.png" alt="css">
-                            <div>CSS</div>
-                        </div>
-                        <div>
-                            <img src="media\icons8-javascript-250.png" alt="js">
-                            <div>JS</div>
-                        </div>
-                    </div>
-                    <div class="backend-text">Back End</div>
-                    <div class="backend-icons">
-                        <div>
-                            <img src="media\icons8-java-250.png" alt="java">
-                            <div>Java</div>
-                        </div>
-                        <div>
-                            <img src="media\icons8-sql-100.png" alt="sql">
-                            <div>SQL</div>
-                        </div>
-                        <div>
-                            <img src="media\icons8-hibernate-100.png" alt="hibernate">
-                            <div>Hibernate</div>
-                        </div>
-                        <div>
-                            <img src="media\icons8-amazon-web-services-300.png" alt="">
-                            <div>AWS</div>
-                        </div>
-                        <div>
-                            <img src="media\icons8-rest-api-100.png" alt="api">
-                            <div>Rest API</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-part-2"></div>
-            </div>
-        </section>
-
-
-        <section id="education-section">
-            <div id="education">
-                <div class="education-header">
-                    <div class="education-text-1">Education</div>
-                    <div class="education-text-2">---Qualification---</div>
-                </div>
-                <div class="education-main">
-                    <div class="education-part-1">
-                        <div>
-                            <div class="text-1">Java BackEnd Development</div>
-                            <div class="text-2">Masai School, Bengaluru</div>
-                            <div class="text-3">May, 2022 - March, 2023</div>
-                            <a href="" target="_blank" class="certificate-btn">Certificate &nbsp;<i class="uil uil-file-download"></i></a>
-                            <br>
-                            <div class="text-4">Completed a Java Back End Development course and acquired strong knowledge in Hibernate, JPA, RDBMS, LLD, Spring Boot, Deployment on AWS, etc., with 1200+ hours of coding experience at Masai School.</div>
-                        </div>
-                    </div>
-                    <div class="education-part-2">
-                        <div>
-                            <div class="text-1">Bachelor of Arts (Political Science Hons.)</div>
-                            <div class="text-2">M. J. K. College, Bettiah</div>
-                            <div class="text-3">June, 2020 - Pursuing</div>
-                            <br>
-                            <div class="text-4">Completed Bachelor of Arts (Political Science Hons.) from M. J. K. College, Bettiah - (845438), affiliated with Indira Gandhi National Open University.</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section id="project-section">
-            <div id="project">
-                <div class="project-text-1">Projects</div>
-                <div class="project-text-2">Here's a few projects, I have worked recently</div>
-
-
-                <div class="project-part-1">
-                    <div class="project-part-1-header">Hajiri</div>
-                    <div class="project-part-1-A">
-                        <div class="project-part-1-A-img">
-                            <img src="media\hajiri-banner.png" alt="hajiri">
-                        </div>
-                        <div class="project-part-1-A-tools">
-                            <img src="media\icons8-java-250.png" alt="icon">
-                            <img src="media\icons8-hibernate-100.png" alt="icon">
-                            <img src="media\icons8-sql-100.png" alt="icon">
-                            <img src="media\icons8-rest-api-100.png" alt="icon">
-                        </div>
-                        <div class="project-part-1-A-tools-text">Tech Stacks</div>
-                    </div>
-                    <div class="project-part-1-B">
-                        <div class="project-part-1-B-header">Hajiri</div>
-                        <div class="project-part-1-B-desc">
-                            <div>
-                                <i class="uil uil-navigator"></i>
-                                Hajiri is an innovative HRMS application designed to streamline the management of employee attendance, leave, and payroll processes. Built with a focus on efficiency and user experience, it integrates modern tools and automation to simplify HR operations for organizations.
-                              </div>
-                              
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                Employees can mark attendance via Slack or WhatsApp, with attendance data displayed on a user-friendly dashboard segregated by date and month.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                Allows employees to apply for leave using predefined templates and automates leave quota renewal for streamlined leave policies.
-                              </div>    
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                Integrates attendance and leave records for accurate salary calculations, supports components like basic pay, HRA, and government compliances (EPF, ESI), and automates tax calculations. Salary slips are generated and delivered via Slack or WhatsApp.
-                              </div>
-                              
-                        </div>
-                        <div class="project-part-1-B-btn">
-                            <a href="https://hajiri.in/" target="_blank">Explore the Website &nbsp; <i class="uil uil-external-link-alt"></i></a>
-                            <!-- <a href="https://github.com/shivendra0852/Online-Plant-Nursery-Rest-API" target="_blank"><i class="uil uil-github"></i> View Code</a> -->
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-part-1">
-                    <div class="project-part-1-header">GreenHood</div>
-                    <div class="project-part-1-A">
-                        <div class="project-part-1-A-img">
-                            <img src="media\1674396863147.jpg" alt="greenhood">
-                        </div>
-                        <div class="project-part-1-A-tools">
-                            <img src="media\icons8-java-250.png" alt="icon">
-                            <img src="media\icons8-hibernate-100.png" alt="icon">
-                            <img src="media\icons8-sql-100.png" alt="icon">
-                            <img src="media\icons8-rest-api-100.png" alt="icon">
-                        </div>
-                        <div class="project-part-1-A-tools-text">Tech Stacks</div>
-                    </div>
-                    <div class="project-part-1-B">
-                        <div class="project-part-1-B-header">GreenHood</div>
-                        <div class="project-part-1-B-desc">
-                            <div>
-                                <i class="uil uil-navigator"></i>
-                                GreenHood is the perfect solution for plant enthusiasts! This innovative REST API enables an online plant nursery application to manage all aspects of operations effortlessly.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                With a team of 5 skilled developers, we have created a Web services application that is specifically designed to cater to the needs of front-end developers, allowing them to easily call various types of API as per their requirements.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                Our Rest API has been built with top-notch authentication and validation protocols to ensure ease of use and maximum security for our users.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                We take pride in our work, and we're especially proud of our admin and customer authentication functionalities, which are second to none.
-                              </div>                              
-                        </div>
-                        <div class="project-part-1-B-btn">
-                            <a href="https://drive.google.com/drive/u/0/folders/1e3D3FLbWeNj0YWJ9H3noRySS8_ZPXnBY" target="_blank">Presentation &nbsp; <i class="uil uil-external-link-alt"></i></a>
-                            <a href="https://github.com/shivendra0852/Online-Plant-Nursery-Rest-API" target="_blank"><i class="uil uil-github"></i> View Code</a>
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-                <div class="project-part-1">
-                    <div class="project-part-1-header">FoodExpress</div>
-                    <div class="project-part-1-A">
-                        <div class="project-part-1-A-img">
-                            <img src="media\food-express-logo-design_79169-3 conv.jpeg" alt="gusto">
-                        </div>
-                        <div class="project-part-1-A-tools">
-                            <img src="media\icons8-java-250.png" alt="">
-                            <img src="media\icons8-hibernate-100.png" alt="">
-                            <img src="media\icons8-sql-100.png" alt="">
-                            <img src="media\icons8-rest-api-100.png" alt="">
-                        </div>
-                        <div class="project-part-1-A-tools-text">Tech Stacks</div>
-                    </div>
-                    <div class="project-part-1-B">
-                        <div class="project-part-1-B-header">FoodExpress</div>
-                        <div class="project-part-1-B-desc">
-                            <div>
-                                <i class="uil uil-navigator"></i>
-                                FoodExpress is the ultimate solution for food lovers! Our Rest API application, developed by a talented team of 5 members using the Spring-Boot framework, provides seamless integration of different types of API to meet the diverse needs of front-end developers.
-                            </div>
-                            
-                            <div>
-                                <i class="uil uil-navigator"></i>
-                                With our website, customers can easily sign up and explore the wide variety of dishes available in our restaurant, placing orders quickly and effortlessly.
-                            </div>
-                            
-                            <div>
-                                <i class="uil uil-navigator"></i>
-                                At FoodExpress, we're committed to providing the best possible user experience. That's why we're especially proud of our exceptional sign up and sign in functionalities that offer seamless access to all the features of our website.
-                            </div>                            
-                        </div>
-                        <div class="project-part-1-B-btn">
-                            <a href="https://drive.google.com/file/d/1QVUFSuE6Dy-KK0e9XplJaxyZcb9FHncH/view?usp=sharing" target="_blank">Presentation &nbsp; <i class="uil uil-external-link-alt"></i></a>
-                            <a href="https://github.com/shivendra0852/Online-Food-Delivery-Application-Rest-API" target="_blank"><i class="uil uil-github"></i> View Code</a>
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-
-
-
-                <!-- <div class="project-part-1">
-                    <div class="project-part-1-header">Tendy</div>
-                    <div class="project-part-1-A">
-                        <div class="project-part-1-A-img">
-                            <img src="https://i.ytimg.com/vi/CAiyLv5Ct9M/maxresdefault.jpg" alt="gusto">
-                        </div>
-                        <div class="project-part-1-A-tools">
-                            <img src="media\icons8-java-250.png" alt="">
-                            <img src="media\icons8-hibernate-100.png" alt="">
-                            <img src="media\icons8-sql-100.png" alt="">
-                        </div>
-                        <div class="project-part-1-A-tools-text">Tech Stacks</div>
-                    </div>
-                    <div class="project-part-1-B">
-                        <div class="project-part-1-B-header">Tendy</div>
-                        <div class="project-part-1-B-desc">
-                            <div><i class="uil uil-navigator"></i>
-                                Tendy is the ultimate solution for efficient tender and vendor management! Our innovative JDBC application, developed by a talented individual, provides seamless integration between tenders and vendors for optimal functionality.</div>
-                            <div><i class="uil uil-navigator"></i>
-                                With our user-friendly interface and intuitive features, managing tenders and vendors has never been easier.</div>
-                            <div><i class="uil uil-navigator"></i>
-                                Tendy offers robust functionality, with admins being able to create tenders and view vendor lists, while vendors can easily bid on available tenders.</div>
-                            <div><i class="uil uil-navigator"></i>
-                                Our application boasts proper authentication and validation protocols, ensuring a smooth and secure experience for all users.</div>                            
-                        </div>
-                        <div class="project-part-1-B-btn">
-                            <a href="https://drive.google.com/drive/folders/1uYtSQlfXY29vIpF8U2cYOe-R8AkiH_og?usp=sharing" target="_blank">Presentation &nbsp; <i class="uil uil-external-link-alt"></i></a>
-                            <a href="https://github.com/shivendra0852/Tender-Management-System" target="_blank"><i class="uil uil-github"></i> View Code</a>
-                            <span></span>
-                        </div>
-                    </div>
-                </div> -->
-
-
-
-
-
-                <div class="project-part-1">
-                    <div class="project-part-1-header">Gusto Clone</div>
-                    <div class="project-part-1-A">
-                        <div class="project-part-1-A-img">
-                            <img src="media\gusto_picture.png" alt="gusto">
-                        </div>
-                        <div class="project-part-1-A-tools">
-                            <img src="media\icons8-html-5-250.png" alt="">
-                            <img src="media\icons8-css3-300.png" alt="">
-                            <img src="media\icons8-javascript-250.png" alt="">
-                        </div>
-                        <div class="project-part-1-A-tools-text">Tech Stacks</div>
-                    </div>
-                    <div class="project-part-1-B">
-                        <div class="project-part-1-B-header">Gusto Clone</div>
-                        <div class="project-part-1-B-desc">
-                            <div>
-                                <i class="uil uil-navigator"></i>
-                                Gusto is the ultimate solution for businesses looking for cloud-based payroll, benefits, and human resource management software. Our powerful platform, developed by a talented team of 5 members, provides easy and efficient management of these critical business functions.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                Our group project allowed us to pool our expertise and resources to create a platform that's robust, reliable, and intuitive to use.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                With Gusto, users can quickly and easily sign up and sign in to the platform, accessing all of the features available on the original website with ease and convenience.
-                              </div>
-                              
-                              <div>
-                                <i class="uil uil-navigator"></i>
-                                As one of the developers on the project, I take pride in the work I've done on the sign-up and sign-in pages, cloning them to a 100% match with the original website to ensure a seamless experience for all users.
-                              </div>                              
-                        </div>
-                        <div class="project-part-1-B-btn">
-                            <a href="https://verdant-panda-50245c.netlify.app/index.html" target="_blank">Explore &nbsp; <i class="uil uil-external-link-alt"></i></a>
-                            <a href="https://github.com/iamamitkumarsaini/perpetual-paper-4225" target="_blank"><i class="uil uil-github"></i> View Code</a>
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-
-
-                <div class="project-part-1">
-                    <div class="project-part-1-header">Dermstore</div>
-                    <div class="project-part-1-A">
-                        <div class="project-part-1-A-img">
-                            <img src="media\dermstrore_picture.png" alt="dermstore">
-                        </div>
-                        <div class="project-part-1-A-tools">
-                            <img src="media\icons8-html-5-250.png" alt="">
-                            <img src="media\icons8-css3-300.png" alt="">
-                            <img src="media\icons8-javascript-250.png" alt="">
-                        </div>
-                        <div class="project-part-1-A-tools-text">Tech Stacks</div>
-                    </div>
-                    <div class="project-part-1-B">
-                        <div class="project-part-1-B-header">Dermstore Clone</div>
-                        <div class="project-part-1-B-desc">
-                            <div><i class="uil uil-navigator"></i>
-                                Welcome to DERMSTORE, the ultimate destination for all your cosmetic needs! In 2021, THG plc acquired us from Target Corporation and migrated us to their cutting-edge Ingenuity e-commerce platform.</div>
-                            <div><i class="uil uil-navigator"></i>
-                                As an individual project, I've poured my heart and soul into creating an experience that matches the original website down to the last detail.</div>
-                            <div><i class="uil uil-navigator"></i>
-                                With our platform, users can seamlessly sign up and sign in to explore all the products available on the original website.</div>
-                            <div><i class="uil uil-navigator"></i>
-                                And that's not all - our platform also enables users to add products to their cart and place orders with ease and convenience. So why wait? Start exploring our vast selection of cosmetics today!</div>
-                            
-                            <br>
-                        </div>
-                        <div class="project-part-1-B-btn">
-                            <a href="https://extraordinary-sopapillas-771fc2.netlify.app/" target="_blank">Explore &nbsp; <i class="uil uil-external-link-alt"></i></a>
-                            <a href="https://github.com/shivendra0852/symptomatic-cows-518" target="_blank"><i class="uil uil-github"></i> View Code</a>
-                            <span></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="github-calender-section">
-            <div id="github-stats">
-                <h1>Days I Code</h1>
-                <br>
-                <div class="calendar" style="width:100%; margin-bottom: 50px;">    
-                </div>
-               
-               <!-- <div id="gs-1">
-                    <img  src="https://github-readme-streak-stats.herokuapp.com/?user=shivendra0852&" alt="shivendra-0852" />
-            
-                    <img  src="https://github-readme-stats.vercel.app/api?username=shivendra0852&show_icons=true" alt="shivendra-0852" />
-                </div> -->
-             </div>
-        </section>
-
-        <section id="contact-section">
-            <div id="contact">
-                <div class="contact-part-1">
-                    <div class="contact-text-1">Contact Me</div>
-                    <div class="contact-text-2">--- Get in Touch ---</div>
-                </div>
-                <div class="contact-part-2">
-                    <div class="contact-part-2-A">
-                        <div>
-                            <i class="uil uil-phone"></i>
-                            <div class="contact-line"><span class="call-me-A">Call Me</span><br> +91 6287821404</div>
-                        </div>
-                        <div>
-                            <i class="uil uil-envelope-alt"></i>
-                            <div class="email-line"><span class="email-A">Email</span><br> shivendrasince2001@gmail.com
-                            </div>
-                        </div>
-                        <div>
-                            <i class="uil uil-map-marker"></i>
-                            <div class="location-line"><span class="location-A">Location</span><br> Bettiah, Bihar -
-                                (845438)</div>
-                        </div>
-                    </div>
-                    <div class="contact-part-2-B">
-                        <input type="text" class="name" placeholder="Name">
-                        <input type="number" class="phone" placeholder="Contact No.">
-                        <input type="email" class="email" placeholder="Email">
-                        <input type="text" class="message" placeholder="Message">
-                    </div>
-                </div>
-                <span class="send-message-btn">Send Message &nbsp;<i class="uil uil-message"></i></span>
-                <div class="contact-part-3">
-                    <a href="https://github.com/shivendra0852" target="_blank" class="contact-github-icon">
-                        <i class="uil uil-github"></i>
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/shivendra-shrivastwa-492273237/" target="_blank"
-                        class="contact-linkedin-icon">
-                        <i class="uil uil-linkedin"></i>
-                    </a>
-
-                    <a href="https://twitter.com/shivendra0852" target="_blank" class="contact-twitter-icon">
-                        <i class="uil uil-twitter"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <section id="footer-section">
-            <div><i class="uil uil-copyright"></i> Created by <span class="footer-name">Shivedra Shrivastwa</span> | All rights reserved.</div>
-        </section>
+        <ul class="hero-links">
+          <li><a href="https://github.com/shivendra0852" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/shivendra-shrivastwa-492273237/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:shrivastwashivendra@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/shivendra.jpg" width="640" height="640" alt="Shivendra Shrivastwa">
+        <figcaption>Java 17 · Spring Boot · Kafka · Redis</figcaption>
+      </figure>
     </div>
-</body>
+  </section>
 
+  <section class="panel" aria-label="Key numbers">
+    <div class="wrap panel-grid">
+      <div class="stat">
+        <p class="stat-label">Partner payouts</p>
+        <p class="stat-value">1,000<span>/day</span></p>
+        <p class="stat-note">Idempotent withdrawals, zero double payments since launch.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-label">Payout turnaround</p>
+        <p class="stat-value">65<span>days</span> <i>→</i> 16<span>days</span></p>
+        <div class="bars" aria-hidden="true">
+          <span class="bar bar-a" style="--w:100%"></span>
+          <span class="bar bar-b" style="--w:25%"></span>
+        </div>
+        <p class="stat-note">Settlement across Uniview and an external ERP.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-label">Work order API, p95</p>
+        <p class="stat-value">850<span>ms</span> <i>→</i> 120<span>ms</span></p>
+        <div class="bars" aria-hidden="true">
+          <span class="bar bar-a" style="--w:100%"></span>
+          <span class="bar bar-b" style="--w:14%"></span>
+        </div>
+        <p class="stat-note">Async Kafka consumers and Redis caching.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-label">Notifications</p>
+        <p class="stat-value">12K<span>/day</span></p>
+        <p class="stat-note">Five channels through one async pipeline, Kafka topics with retries and DLQ.</p>
+      </div>
+      <div class="stat">
+        <p class="stat-label">Search cost</p>
+        <p class="stat-value">~21k<span>rupees/mo</span></p>
+        <p class="stat-note">Elasticsearch indexing rework: about 2.4 lakh rupees a year, no search-quality regression.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label"><span class="num">01</span>Experience</p>
+        <h2>Where I have worked</h2>
+      </header>
+
+      <div class="lead reveal">
+        <p>Two teams, three years, and a habit of owning the systems money moves through: payouts, settlement and the work orders behind them.</p>
+        <ul class="lead-figs">
+          <li><strong>5</strong> notification channels, one pipeline</li>
+          <li><strong>~60%</strong> faster approvals</li>
+          <li><strong>~40%</strong> lower database load</li>
+        </ul>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="when">
+            <span class="now">Dec 2024 — Present</span>
+            <span>Bengaluru</span>
+          </div>
+          <div class="what">
+            <h3>NoBroker Technologies Solutions</h3>
+            <p class="role">SDE-1 · Uniview Interiors</p>
+            <ul>
+              <li>Architected and developed a settlement platform with idempotent payout processing (effectively exactly once via dedup keys), handling 1K+ withdrawals/day with zero double payment incidents, reducing partner payout TAT from <strong>~65 days to ~16 days (4x improvement)</strong>.</li>
+                          <li>Designed a Saga-based distributed transaction workflow between Uniview and an external ERP, using an append-only ledger, HMAC-signed webhooks with duplicate-event handling, and Quartz-driven reconciliation to guarantee eventual consistency and data correctness <strong>without 2PC</strong>.</li>
+                          <li>Optimized Purchase Order (PO) APIs by offloading non-critical work to async Kafka consumers and caching hot-path data in Redis, reducing tail latency (<strong>p95: 850ms to 120ms</strong>, p99: 1.8s to 250ms), avg latency from ~600ms to ~50ms (~92%), and DB load by ~40%.</li>
+                          <li>Cut Elasticsearch infrastructure cost by <strong>~21k rupees per month (~2.4 lakh rupees a year)</strong> by optimizing how ticket fields are analyzed and indexed in Lucene, restricting ngram indexing to high-signal fields (ticket.title, creator.Name) and dropping it from bulky conversation text, which significantly shrank index size with no regression in partial match top-5 search quality or latency (mixed field boosts, analyzers, and refresh policy).</li>
+                          <li>Redesigned Uniview's Approval Workflow across all three verticals, making approvals transactional across MySQL, MongoDB, and Elasticsearch (all-or-nothing updates), with state-machine routing and immutable audit logs, eliminating partial approval states and reducing approval TAT by <strong>~60%</strong>.</li>
+                          <li>Re-architected Uniview's multi-tenant notification system into an annotation-driven async pipeline (AOP triggers, Strategy-based resolution, Channel Factory) fanning out across 5 channels (email, SMS, web push, mobile push, WhatsApp) over per-channel Kafka topics with per-tenant templates, retries and DLQ, powering <strong>12K+ notifications/day</strong> across all three verticals and decoupling delivery from business logic so any new workflow event emits notifications through a single annotation.</li>
+                          <li>Eliminated Gmail API 429 quota failures in the ticket service via a transactional outbox with quota-aware rate limiting, exponential backoff and idempotent sends, delivering 2K+ emails/day with <strong>~99% fewer customer-facing failures</strong>.</li>
+            </ul>
+            <p class="tags"><span>Java 17</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>MySQL</span><span>MongoDB</span><span>Elasticsearch</span><span>Quartz</span><span>AWS</span></p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="when">
+            <span>Sep 2023 — Nov 2024</span>
+            <span>Gurugram</span>
+          </div>
+          <div class="what">
+            <h3>Krenai Services</h3>
+            <p class="role">SDE-1</p>
+            <ul>
+              <li>Built Hajiri from scratch, an HRMS covering attendance, leave and payroll, now used by a client to manage <strong>10,000+ employees</strong>.</li>
+              <li>Designed attendance workflows with Slack and WhatsApp punch-in, and <strong>published Hajiri as a Slack app</strong>.</li>
+              <li>Made the attendance API <strong>40 to 50% faster</strong> across 10,000+ daily requests by removing N+1 queries and caching the read-heavy paths.</li>
+              <li>Owned AWS deployment and <strong>production operations</strong>: Elastic Beanstalk, RDS, S3 and CloudWatch.</li>
+            </ul>
+            <p class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>Slack API</span><span>WhatsApp API</span><span>AWS</span></p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" id="sidework">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label"><span class="num">02</span>Side work</p>
+        <h2>What I build on my own time</h2>
+      </header>
+
+      <article class="sidework reveal">
+        <div class="sidework-head">
+          <p class="status"><span class="dot"></span>In progress</p>
+          <h3>High-scale distributed API</h3>
+          <p class="sidework-sub">A REST API built to find where a Java service actually breaks under load, one bottleneck at a time.</p>
+          <p class="tags"><span>Java</span><span>Spring Boot</span><span>Redis</span><span>Kafka</span><span>MySQL</span><span>GCP</span></p>
+        </div>
+        <div class="sidework-body">
+          <ul>
+            <li><strong>The target:</strong> 1M+ requests a second, approached with horizontal scaling, load balancing, caching and tuned connection pools rather than a bigger box.</li>
+            <li><strong>How I work it:</strong> each change is benchmarked under progressively heavier load, so CPU, database and network bottlenecks surface one at a time instead of all at once.</li>
+            <li><strong>Where it runs:</strong> containerised instances behind a load balancer on GCP, reading p95 and p99 latency, CPU, network and database use to decide what to fix next.</li>
+          </ul>
+          <p class="sidework-note">The 1M+ figure is the target. The numbers I have so far come from my own load tests, not from production traffic, and I will publish them here as they hold up.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label"><span class="num">03</span>Skills</p>
+        <h2>What I work with</h2>
+      </header>
+      <div class="skills reveal">
+        <div class="skill-row">
+          <h3>Languages</h3>
+          <p>Java · TypeScript · SQL</p>
+        </div>
+        <div class="skill-row">
+          <h3>Frameworks</h3>
+          <p>Spring Boot · Spring Security · JPA / Hibernate · REST · JUnit · Mockito</p>
+        </div>
+        <div class="skill-row">
+          <h3>Data and messaging</h3>
+          <p>MySQL · MongoDB · Elasticsearch · Redis · Apache Kafka</p>
+        </div>
+        <div class="skill-row">
+          <h3>Distributed systems</h3>
+          <p>Event-driven architecture · Saga and eventual consistency · Idempotency · Transactional outbox · Quartz scheduling</p>
+        </div>
+        <div class="skill-row">
+          <h3>Platform</h3>
+          <p>Docker · Kubernetes · AWS · GCP · Maven · Jenkins · Git</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="education">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label"><span class="num">04</span>Education</p>
+        <h2>Where I studied</h2>
+      </header>
+      <div class="edu reveal">
+        <div>
+          <h3>National Institute of Technology, Patna</h3>
+          <p>Bachelor of Technology (B.Tech) · 2020 — 2024 · CGPA 8.1 / 10</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="label"><span class="num">05</span>Contact</p>
+        <h2>Get in touch</h2>
+      </header>
+      <p class="contact-sub reveal">Email is the fastest way to reach me.</p>
+      <a class="contact-email reveal" href="mailto:shrivastwashivendra@gmail.com">shrivastwashivendra@gmail.com</a>
+      <div class="contact-links reveal">
+        <a href="tel:+916287821404">+91 62878 21404</a>
+        <a href="https://www.linkedin.com/in/shivendra-shrivastwa-492273237/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/shivendra0852" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Shivendra Shrivastwa · Bengaluru, India</p>
+    <p><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<script src="main.js?v=3" defer></script>
+</body>
 </html>
-<script src="js/script.js"></script>
-<script src="calendar.js"></script>
-<script>
-    function openResume(){
-        window.open("https://drive.google.com/file/d/1NKVeOFzTfcn7HKYwJ6KhVuQvEC64qOOH/view?usp=sharing");
-    }
-    GitHubCalendar(".calendar", "shivendra0852");
-    GitHubCalendar(".calendar", "shivendra0852", { responsive: true });
-</script>
-<!-- Done -->
