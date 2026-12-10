@@ -91,8 +91,8 @@
       </div>
       <div class="stat">
         <p class="stat-label">Search cost</p>
-        <p class="stat-value">~21k<span>rupees/mo</span></p>
-        <p class="stat-note">Elasticsearch indexing rework: about 2.4 lakh rupees a year, no search-quality regression.</p>
+        <p class="stat-value">~2L<span>rupees/mo</span></p>
+        <p class="stat-note">Elasticsearch indexing rework: about 24 lakh rupees a year, no search-quality regression.</p>
       </div>
     </div>
   </section>
@@ -126,7 +126,7 @@
               <li>Architected and developed a settlement platform with idempotent payout processing (effectively exactly once via dedup keys), handling 1K+ withdrawals/day with zero double payment incidents, reducing partner payout TAT from <strong>~65 days to ~16 days (4x improvement)</strong>.</li>
                           <li>Designed a Saga-based distributed transaction workflow between Uniview and an external ERP, using an append-only ledger, HMAC-signed webhooks with duplicate-event handling, and Quartz-driven reconciliation to guarantee eventual consistency and data correctness <strong>without 2PC</strong>.</li>
                           <li>Optimized Purchase Order (PO) APIs by offloading non-critical work to async Kafka consumers and caching hot-path data in Redis, reducing tail latency (<strong>p95: 850ms to 120ms</strong>, p99: 1.8s to 250ms), avg latency from ~600ms to ~50ms (~92%), and DB load by ~40%.</li>
-                          <li>Cut Elasticsearch infrastructure cost by <strong>~21k rupees per month (~2.4 lakh rupees a year)</strong> by optimizing how ticket fields are analyzed and indexed in Lucene, restricting ngram indexing to high-signal fields (ticket.title, creator.Name) and dropping it from bulky conversation text, which significantly shrank index size with no regression in partial match top-5 search quality or latency (mixed field boosts, analyzers, and refresh policy).</li>
+                          <li>Cut Elasticsearch infrastructure cost by <strong>~2 lakh rupees per month (~24 lakh rupees a year)</strong> by optimizing how ticket fields are analyzed and indexed in Lucene, restricting ngram indexing to high-signal fields (ticket.title, creator.Name) and dropping it from bulky conversation text, which significantly shrank index size with no regression in partial match top-5 search quality or latency (mixed field boosts, analyzers, and refresh policy).</li>
                           <li>Redesigned Uniview's Approval Workflow across all three verticals, making approvals transactional across MySQL, MongoDB, and Elasticsearch (all-or-nothing updates), with state-machine routing and immutable audit logs, eliminating partial approval states and reducing approval TAT by <strong>~60%</strong>.</li>
                           <li>Re-architected Uniview's multi-tenant notification system into an annotation-driven async pipeline (AOP triggers, Strategy-based resolution, Channel Factory) fanning out across 5 channels (email, SMS, web push, mobile push, WhatsApp) over per-channel Kafka topics with per-tenant templates, retries and DLQ, powering <strong>12K+ notifications/day</strong> across all three verticals and decoupling delivery from business logic so any new workflow event emits notifications through a single annotation.</li>
                           <li>Eliminated Gmail API 429 quota failures in the ticket service via a transactional outbox with quota-aware rate limiting, exponential backoff and idempotent sends, delivering 2K+ emails/day with <strong>~99% fewer customer-facing failures</strong>.</li>
